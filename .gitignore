@@ -1,0 +1,24 @@
+# Maven
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Node/React
+node_modules/
+dist/
+build/
+.npm
+*.log
+
+# Misc
+.DS_Store
+*.swp
+.env
+.antigravity/
+brain/
